@@ -1,4 +1,4 @@
-name: Build Windows DLL
+name: Build Windows and ARM64 package
 
 on:
   push:
@@ -42,17 +42,31 @@ jobs:
 
       - name: Configure MSVC x64
         run: |
-          cmake -S "$env:SO2_SOURCE_DIR" -B "$env:GITHUB_WORKSPACE/build-actions" -G "Visual Studio 17 2022" -A x64
+          cmake -S "$env:SO2_SOURCE_DIR" -B "$env:SO2_SOURCE_DIR/build" -G "Visual Studio 17 2022" -A x64
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-      - name: Build Release DLL
+      - name: Build Windows programs
         run: |
-          cmake --build "$env:GITHUB_WORKSPACE/build-actions" --config Release --target so2_cheat --parallel 2
+          cmake --build "$env:SO2_SOURCE_DIR/build" --config Release --target so2_cheat so2_loader so2_injector --parallel 2
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Install Android NDK r27c
+        run: |
+          $ndkVersion = '27.2.12479018'
+          $ndk = Join-Path $env:ANDROID_HOME "ndk/$ndkVersion"
+          if (-not (Test-Path -LiteralPath (Join-Path $ndk 'toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe'))) {
+            & (Join-Path $env:ANDROID_HOME 'cmdline-tools/latest/bin/sdkmanager.bat') "ndk;$ndkVersion"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+          "SO2_NDK_ROOT=$ndk" >> $env:GITHUB_ENV
+
+      - name: Build ARM64 helper and agent
+        run: |
+          & (Join-Path $env:SO2_SOURCE_DIR 'scripts/build-guest.ps1') -NdkRoot $env:SO2_NDK_ROOT -Python python
 
       - name: Verify output
         run: |
-          $release = Join-Path $env:GITHUB_WORKSPACE 'build-actions/Release'
+          $release = Join-Path $env:SO2_SOURCE_DIR 'build/Release'
           $dlls = @(Get-ChildItem -LiteralPath $release -Filter 'so2_cheat*.dll' -File -ErrorAction Stop)
           if ($dlls.Count -ne 1 -or $dlls[0].Length -eq 0) {
             throw 'Expected one nonempty so2_cheat DLL.'
@@ -62,15 +76,49 @@ jobs:
             if ($file.Length -eq 0) { throw "Empty bundle: $bundle" }
           }
 
-      - name: Upload DLL and assets
+          foreach ($path in @('so2_loader.exe', 'so2_injector.exe')) {
+            $file = Get-Item -LiteralPath (Join-Path $release $path) -ErrorAction Stop
+            if ($file.Length -eq 0) { throw "Empty Windows program: $path" }
+          }
+          foreach ($path in @('guest/combined/out/libso2_combined_v136_arm64.so',
+                               'guest/out-root/agent', 'guest/out-root/remote_injector')) {
+            $file = Get-Item -LiteralPath (Join-Path $env:SO2_SOURCE_DIR $path) -ErrorAction Stop
+            if ($file.Length -eq 0) { throw "Empty Android program: $path" }
+          }
+
+      - name: Stage runnable package
+        run: |
+          $package = Join-Path $env:GITHUB_WORKSPACE 'package/so2-clean'
+          New-Item -ItemType Directory -Path $package -Force | Out-Null
+          Push-Location $env:SO2_SOURCE_DIR
+          try {
+            $tracked = @(git ls-files)
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            foreach ($path in $tracked) {
+              $destination = Join-Path $package $path
+              New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null
+              Copy-Item -LiteralPath $path -Destination $destination
+            }
+          } finally { Pop-Location }
+          foreach ($path in @('so2_cheat_v136.dll', 'so2_loader.exe', 'so2_injector.exe',
+                               'rain.bundle', 'model.bundle', 'fog.bundle', 'sky.bundle')) {
+            $destination = Join-Path $package 'build/Release'
+            New-Item -ItemType Directory -Path $destination -Force | Out-Null
+            Copy-Item -LiteralPath (Join-Path $env:SO2_SOURCE_DIR "build/Release/$path") -Destination $destination
+          }
+          foreach ($path in @('guest/combined/out/libso2_combined_v136_arm64.so',
+                               'guest/out-root/agent', 'guest/out-root/remote_injector',
+                               'guest/out-root/remote_injector_manual')) {
+            $source = Join-Path $env:SO2_SOURCE_DIR $path
+            $destination = Join-Path $package $path
+            New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null
+            Copy-Item -LiteralPath $source -Destination $destination
+          }
+
+      - name: Upload runnable package
         uses: actions/upload-artifact@v4
         with:
-          name: so2-windows-x64-release
-          path: |
-            build-actions/Release/so2_cheat*.dll
-            build-actions/Release/rain.bundle
-            build-actions/Release/model.bundle
-            build-actions/Release/fog.bundle
-            build-actions/Release/sky.bundle
+          name: so2-complete-release
+          path: package/so2-clean/
           if-no-files-found: error
           retention-days: 7
