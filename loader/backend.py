@@ -32,7 +32,7 @@ COMBINED_SCRIPT = ROOT / "guest" / "combined" / "run.py"
 HELPER_DIR = ROOT / "guest" / "combined" / "out"
 PAIR_MANIFEST = ROOT / "loader" / "artifact_pair.json"
 DEFAULT_ADB = Path(r"C:\Program Files\BlueStacks_nxt\HD-Adb.exe")
-DEFAULT_SERIAL = "emulator-5564"
+DEFAULT_SERIAL = "127.0.0.1:5555"
 PACKAGE = "com.axlebolt.standoff2"
 
 
