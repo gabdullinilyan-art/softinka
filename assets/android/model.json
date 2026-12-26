@@ -1,0 +1,25 @@
+{
+  "unity": "6000.3.13f1",
+  "target": "Android",
+  "bundle": "model.bundle",
+  "prefab": "assets/charactermodels/miami.prefab",
+  "source": "user-provided UnityFS cache (1)",
+  "sha256": "477aee6ce9c5954802e8a2d49ffad14b65034b5972c79c4235c15e3799fd6718",
+  "bytes": 30431524,
+  "mesh": "Miami",
+  "vertices": 19616,
+  "bones": 69,
+  "bindposes": 69,
+  "objects": {
+    "GameObject": 431,
+    "Transform": 431,
+    "SkinnedMeshRenderer": 5,
+    "Mesh": 5,
+    "Material": 47,
+    "Texture2D": 27,
+    "AssetBundle": 1,
+    "Shader": 17
+  },
+  "dependencies": [],
+  "verification": "UnityFS size/version, prefab path, 69 unique Miami bone names and 69 bindposes verified offline. Runtime bone match and display require an in-game check."
+}

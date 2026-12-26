@@ -1,0 +1,68 @@
+{
+  "unity": "6000.3.13f1",
+  "target": "Android",
+  "bundle": "fog.bundle",
+  "prefab": "assets/so2fog/fog.prefab",
+  "follow_camera": true,
+  "sha256": "e37b4b6abc94acf33b54e8a4da7f967c556561f1308646731ea7ec9348d495a8",
+  "bytes": 97413,
+  "cab": "CAB-df25a7a9ea03204a59ea65a00e3c3955",
+  "dependencies": [],
+  "objects": {
+    "GameObject": 2,
+    "ParticleSystem": 1,
+    "Shader": 1,
+    "Texture2D": 1,
+    "ParticleSystemRenderer": 1,
+    "AssetBundle": 1,
+    "Material": 1,
+    "Transform": 2
+  },
+  "shader": "Mobile/Particles/Alpha Blended",
+  "shader_platforms": [
+    9
+  ],
+  "template_sha256": "cb9c707a4391206a1e04bd9062da16d9a18c2c706f2f3cef52bde45ff075d9a4",
+  "source_art": "AssetBundles/Fog/fog-wisp.png",
+  "source_art_sha256": "0f0ec3588a3a24aef5871e58154066851f98cd6d1fda6d02ceb42e638b5e7f07",
+  "particles": {
+    "rate_per_second": 6.5,
+    "maximum": 112,
+    "lifetime_seconds": [
+      10.0,
+      15.0
+    ],
+    "size_meters": [
+      2.7,
+      5.0
+    ],
+    "emitter_box_meters": [
+      34.0,
+      5.0,
+      18.0
+    ],
+    "emitter_forward_meters": 18.0,
+    "velocity_meters_per_second": {
+      "x": [
+        -0.22,
+        0.22
+      ],
+      "y": [
+        -0.03,
+        0.08
+      ],
+      "z": [
+        -0.11,
+        0.11
+      ]
+    },
+    "simulation": "world",
+    "collision": "off"
+  },
+  "controls": {
+    "intensity": "ParticleSystem.EmissionModule.rateOverTime + Material._TintColor alpha",
+    "tint": "ParticleSystem.MainModule.startColor or Material._TintColor",
+    "area": "ParticleSystem.ShapeModule.scale and position; emitter follows camera"
+  },
+  "verification": "Serialized data, references, Android target and RGBA texture roundtrip verified; runtime rendering requires in-game validation."
+}

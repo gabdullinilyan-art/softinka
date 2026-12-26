@@ -1,0 +1,51 @@
+{
+  "source_sha256": "477aee6ce9c5954802e8a2d49ffad14b65034b5972c79c4235c15e3799fd6718",
+  "source_prefab": "assets/customrain/customrain_rig.prefab",
+  "sha256": "05f768b446fb9432d8af42978a020f8109d75ec3dce997a6622f5a7811c95af5",
+  "bytes": 48213,
+  "unity": "6000.3.13f1",
+  "target": "Android",
+  "bundle": "rain.bundle",
+  "prefab": "assets/so2rain/rain.prefab",
+  "aliases": [
+    "assets/so2rain/rain.prefab",
+    "assets/customrain/customrain_rig.prefab"
+  ],
+  "follow_camera": true,
+  "cab": "CAB-30c0e5ddfe9b79069211f0e6287c8d9d",
+  "dependencies": [],
+  "objects": {
+    "ParticleSystemRenderer": 1,
+    "Transform": 1,
+    "GameObject": 1,
+    "Shader": 1,
+    "Material": 1,
+    "AssetBundle": 1,
+    "ParticleSystem": 1
+  },
+  "shader": "Hidden/CustomRain/Streak",
+  "shader_platforms": [
+    9,
+    18
+  ],
+  "shader_sha256": "fb09f7f197a668f0370591b504b4138b60ec686aef065038cd77c2ae509385e9",
+  "material_preserved": true,
+  "particles": {
+    "rate_per_second": 900,
+    "maximum": 1600,
+    "emitter_height": 12,
+    "area": [
+      38,
+      42
+    ],
+    "velocity_y": [
+      -24,
+      -19
+    ],
+    "simulation": "world",
+    "noise": false,
+    "collision": "static_world3D_medium",
+    "maximum_collision_shapes": 64
+  },
+  "verification": "Checked source identity, Android target, prefab graph, shader/material bytes, aliases and bounded ParticleSystem settings; rendering requires in-game validation."
+}

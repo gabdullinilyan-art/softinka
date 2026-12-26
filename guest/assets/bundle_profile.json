@@ -1,0 +1,408 @@
+{
+  "unity_version": "6000.3.13f1",
+  "elf_sha256": "a5d530e0ee7f4982d4bafec50c6109737b6119525935cac3e423e5145ff33e0f",
+  "bindings": [
+    {
+      "name": "string_create",
+      "method": "private string CreateString(char* p, int p, int p)",
+      "rva": 105162380,
+      "signature": "e00301aae103022ae203032a01000014"
+    },
+    {
+      "name": "type_get",
+      "method": "public static Type GetType(string p)",
+      "rva": 104472076,
+      "signature": "ffc300d1fe5701a9f44f02a9950e03d0"
+    },
+    {
+      "name": "gc_alloc",
+      "method": "public static GCHandle Alloc(object p, GCHandleType p)",
+      "rva": 105896060,
+      "signature": "480080523f1000712230881ae1031faa"
+    },
+    {
+      "name": "gc_target",
+      "method": "public object get_Target()",
+      "rva": 105912172,
+      "signature": "fe4fbfa9000040f9200100b4c0000037"
+    },
+    {
+      "name": "gc_free",
+      "method": "public void Free()",
+      "rva": 105938188,
+      "signature": "fe4fbfa9130040f9530100b4e1031faa"
+    },
+    {
+      "name": "sync_current",
+      "method": "public static SynchronizationContext get_Current()",
+      "rva": 105393120,
+      "signature": "fe0f1ff8e0031faacb820194400100b4"
+    },
+    {
+      "name": "sync_exec",
+      "method": "public void Exec()",
+      "rva": 108975092,
+      "signature": "ffc301d1fe5705a9f44f06a954ec02b0"
+    },
+    {
+      "name": "sync_tasks",
+      "method": "private static void ExecuteTasks()",
+      "rva": 108975004,
+      "signature": "fe4fbfa953ec029068c27e39c8000037"
+    },
+    {
+      "name": "main_thread",
+      "method": "private static bool CurrentThreadIsMainThread()",
+      "rva": 108988260,
+      "signature": "fe4fbfa933ec02d0602240f9a00000b5"
+    },
+    {
+      "name": "bundle_load",
+      "method": "public static AssetBundleCreateRequest LoadFromFileAsync(string p)",
+      "rva": 163289500,
+      "signature": "e1031f2ae2031faa21feff17fe57bea9"
+    },
+    {
+      "name": "bundle_get",
+      "method": "public AssetBundle get_assetBundle()",
+      "rva": 163291004,
+      "signature": "fe57bea9f44f01a9b34e01b0f40300aa"
+    },
+    {
+      "name": "asset_load",
+      "method": "public AssetBundleRequest LoadAssetAsync(string p, Type p)",
+      "rva": 163290004,
+      "signature": "fe57bea9f44f01a9e10200b4281040b9"
+    },
+    {
+      "name": "asset_get",
+      "method": "public Object get_asset()",
+      "rva": 163288376,
+      "signature": "080040f902055ea940001fd6fe57bea9"
+    },
+    {
+      "name": "bundle_unload",
+      "method": "public void Unload(bool p)",
+      "rva": 163289708,
+      "signature": "fe57bea9f44f01a9b44e01b0f303012a"
+    },
+    {
+      "name": "done",
+      "method": "public bool get_isDone()",
+      "rva": 108934840,
+      "signature": "fe0f1ef8f44f01a9200200b4130840f9"
+    },
+    {
+      "name": "instantiate",
+      "method": "public static Object Instantiate(Object p)",
+      "rva": 108979756,
+      "signature": "fe57bea9f44f01a935ec02f0f4b202b0"
+    },
+    {
+      "name": "destroy",
+      "method": "public static void Destroy(Object p)",
+      "rva": 109013868,
+      "signature": "fe57bea9f44f01a914ec0290b5b202b0"
+    },
+    {
+      "name": "alive",
+      "method": "public static bool op_Implicit(Object p)",
+      "rva": 108990980,
+      "signature": "fe57bea9f44f01a934ec02b0d5b202d0"
+    },
+    {
+      "name": "camera",
+      "method": "public static Camera get_main()",
+      "rva": 114462576,
+      "signature": "fe0f1ef8f44f01a993c202b0684e7639"
+    },
+    {
+      "name": "camera_clear_flags",
+      "method": "public CameraClearFlags get_clearFlags()",
+      "rva": 114430064,
+      "signature": "fe0f1ef8f44f01a9d3c20290f40300aa"
+    },
+    {
+      "name": "camera_set_clear_flags",
+      "method": "public void set_clearFlags(CameraClearFlags p)",
+      "rva": 114428552,
+      "signature": "fe57bea9f44f01a9d4c202b0f303012a"
+    },
+    {
+      "name": "camera_depth",
+      "method": "public float get_depth()",
+      "rva": 114400044,
+      "signature": "fe0f1ef8f44f01a913c30290f40300aa"
+    },
+    {
+      "name": "camera_type",
+      "method": "public CameraType get_cameraType()",
+      "rva": 114420592,
+      "signature": "fe0f1ef8f44f01a9d3c202f0f40300aa"
+    },
+    {
+      "name": "camera_target",
+      "method": "public RenderTexture get_targetTexture()",
+      "rva": 114419232,
+      "signature": "fe57bea9f44f01a9d3c202f0f40300aa"
+    },
+    {
+      "name": "behaviour_enabled",
+      "method": "public bool get_enabled()",
+      "rva": 108940464,
+      "signature": "fe0f1ef8f44f01a993ec02b0f40300aa"
+    },
+    {
+      "name": "render_skybox",
+      "method": "public static Material get_skybox()",
+      "rva": 123727124,
+      "signature": "fe0f1ef8f44f01a9f37b02f068665139"
+    },
+    {
+      "name": "render_skybox_set",
+      "method": "public static void set_skybox(Material p)",
+      "rva": 123695912,
+      "signature": "fe57bea9f44f01a9347c02d0554602f0"
+    },
+    {
+      "name": "render_fog_get",
+      "method": "public static bool get_fog()",
+      "rva": 123808084,
+      "signature": "fe4fbfa9737b0290602a41f9a00000b5"
+    },
+    {
+      "name": "render_fog_set",
+      "method": "public static void set_fog(bool p)",
+      "rva": 123669460,
+      "signature": "fe0f1ef8f44f01a9747c0290f303002a"
+    },
+    {
+      "name": "render_fog_start_get",
+      "method": "public static float get_fogStartDistance()",
+      "rva": 123826032,
+      "signature": "fe4fbfa9537b029060a243f9a00000b5"
+    },
+    {
+      "name": "render_fog_start_set",
+      "method": "public static void set_fogStartDistance(float p)",
+      "rva": 123787580,
+      "signature": "e80f1efcfe4f01a90840201e937b0290"
+    },
+    {
+      "name": "render_fog_end_get",
+      "method": "public static float get_fogEndDistance()",
+      "rva": 123737216,
+      "signature": "fe4fbfa9f37b029060f642f9a00000b5"
+    },
+    {
+      "name": "render_fog_end_set",
+      "method": "public static void set_fogEndDistance(float p)",
+      "rva": 123811052,
+      "signature": "e80f1efcfe4f01a90840201e537b02f0"
+    },
+    {
+      "name": "render_fog_mode_get",
+      "method": "public static FogMode get_fogMode()",
+      "rva": 123815328,
+      "signature": "fe4fbfa9537b02d0601e42f9a00000b5"
+    },
+    {
+      "name": "render_fog_mode_set",
+      "method": "public static void set_fogMode(FogMode p)",
+      "rva": 123643180,
+      "signature": "fe0f1ef8f44f01a9947c02d0f303002a"
+    },
+    {
+      "name": "render_fog_density_get",
+      "method": "public static float get_fogDensity()",
+      "rva": 123777640,
+      "signature": "fe4fbfa9937b02d0604a46f9a00000b5"
+    },
+    {
+      "name": "render_fog_density_set",
+      "method": "public static void set_fogDensity(float p)",
+      "rva": 123770576,
+      "signature": "e80f1efcfe4f01a90840201eb37b0290"
+    },
+    {
+      "name": "render_fog_color_get",
+      "method": "private static void get_fogColor_Injected(out Color p)",
+      "rva": 123781188,
+      "signature": "fe0f1ef8f44f01a9947b02b0f30300aa"
+    },
+    {
+      "name": "render_fog_color_set",
+      "method": "private static void set_fogColor_Injected(in Color p)",
+      "rva": 123723412,
+      "signature": "fe0f1ef8f44f01a9147c0290f30300aa"
+    },
+    {
+      "name": "scene_active",
+      "method": "public static Scene GetActiveScene()",
+      "rva": 109082168,
+      "signature": "fe0f1ef8f44f01a974eb02f033b202d0"
+    },
+    {
+      "name": "objects_by_type",
+      "method": "public static Object[] FindObjectsByType(Type p, FindObjectsSortMode p)",
+      "rva": 109078656,
+      "signature": "fe0f1df8f65701a9f44f02a995eb0290"
+    },
+    {
+      "name": "object_name",
+      "method": "public string get_name()",
+      "rva": 109076008,
+      "signature": "17bbff17fe0f1ef8f44f01a994eb02b0"
+    },
+    {
+      "name": "component_gameobject",
+      "method": "public GameObject get_gameObject()",
+      "rva": 108875708,
+      "signature": "fe57bea9f44f01a913ed02b0f40300aa"
+    },
+    {
+      "name": "gameobject_child_component",
+      "method": "public Component GetComponentInChildren(Type p, bool p)",
+      "rva": 108934388,
+      "signature": "fe5fbda9f65701a9f44f02a995ec02d0"
+    },
+    {
+      "name": "renderer_enabled",
+      "method": "public bool get_enabled()",
+      "rva": 123809848,
+      "signature": "fe0f1ef8f44f01a9537b02f0f40300aa"
+    },
+    {
+      "name": "renderer_set_enabled",
+      "method": "public void set_enabled(bool p)",
+      "rva": 123754576,
+      "signature": "fe57bea9f44f01a9d47b0290f303012a"
+    },
+    {
+      "name": "skinned_root_bone",
+      "method": "public Transform get_rootBone()",
+      "rva": 123767340,
+      "signature": "fe57bea9f44f01a9b37b02b0f40300aa"
+    },
+    {
+      "name": "skinned_set_root_bone",
+      "method": "public void set_rootBone(Transform p)",
+      "rva": 123775708,
+      "signature": "fe0f1df8f65701a9f44f02a9937b02f0"
+    },
+    {
+      "name": "skinned_bones",
+      "method": "public Transform[] get_bones()",
+      "rva": 123774004,
+      "signature": "fe0f1ef8f44f01a9937b02f0f40300aa"
+    },
+    {
+      "name": "skinned_set_bones",
+      "method": "public void set_bones(Transform[] p)",
+      "rva": 123815992,
+      "signature": "fe57bea9f44f01a9547b02d0f30301aa"
+    },
+    {
+      "name": "renderer_shared_materials",
+      "method": "public Material[] get_sharedMaterials()",
+      "rva": 123806008,
+      "signature": "c3e2ff17fe57bea9f44f01a9757b0290"
+    },
+    {
+      "name": "renderer_material",
+      "method": "public Material get_material()",
+      "rva": 123632712,
+      "signature": "01000014fe57bea9f44f01a9b37c02d0"
+    },
+    {
+      "name": "material_shader",
+      "method": "public Shader get_shader()",
+      "rva": 123704848,
+      "signature": "fe57bea9f44f01a9337c0290f40300aa"
+    },
+    {
+      "name": "shader_supported",
+      "method": "public bool get_isSupported()",
+      "rva": 123624872,
+      "signature": "fe0f1ef8f44f01a9b37c02f0f40300aa"
+    },
+    {
+      "name": "material_has_property",
+      "method": "public bool HasProperty(int p)",
+      "rva": 123716816,
+      "signature": "fe0f1df8f65701a9f44f02a9147c02b0"
+    },
+    {
+      "name": "material_color_get",
+      "method": "private static void GetColorImpl_Injected(IntPtr p, int p, out Color p)",
+      "rva": 123782020,
+      "signature": "fe0f1df8f65701a9f44f02a9967b02d0"
+    },
+    {
+      "name": "material_color_set",
+      "method": "private static void SetColorImpl_Injected(IntPtr p, int p, in Color p)",
+      "rva": 123760460,
+      "signature": "fe0f1df8f65701a9f44f02a9d67b0290"
+    },
+    {
+      "name": "shader_property_id",
+      "method": "public static int PropertyToID(string p)",
+      "rva": 123615656,
+      "signature": "ff4301d1fe1b00f9f44f04a9d47c02f0"
+    },
+    {
+      "name": "component_transform",
+      "method": "public Transform get_transform()",
+      "rva": 108933976,
+      "signature": "fe57bea9f44f01a993ec02d0f40300aa"
+    },
+    {
+      "name": "gameobject_transform",
+      "method": "public Transform get_transform()",
+      "rva": 108955044,
+      "signature": "fe57bea9f44f01a973ec02b0f40300aa"
+    },
+    {
+      "name": "gameobject_set_active",
+      "method": "public void SetActive(bool p)",
+      "rva": 108885428,
+      "signature": "fe57bea9f44f01a9f4ec02d0f303012a"
+    },
+    {
+      "name": "position_get",
+      "method": "private static void get_position_Injected(IntPtr p, out Vector3 p)",
+      "rva": 108983528,
+      "signature": "fe57bea9f44f01a935ec02f0f30301aa"
+    },
+    {
+      "name": "position_set",
+      "method": "private static void set_position_Injected(IntPtr p, in Vector3 p)",
+      "rva": 109059296,
+      "signature": "fe57bea9f44f01a9b5eb02b0f30301aa"
+    },
+    {
+      "name": "rotation_get",
+      "method": "private static void get_rotation_Injected(IntPtr p, out Quaternion p)",
+      "rva": 109015316,
+      "signature": "fe57bea9f44f01a9f5eb02f0f30301aa"
+    },
+    {
+      "name": "position_rotation_set",
+      "method": "private static void SetPositionAndRotation_Injected(IntPtr p, in Vector3 p, in Quaternion p)",
+      "rva": 109003724,
+      "signature": "fe0f1df8f65701a9f44f02a916ec02d0"
+    },
+    {
+      "name": "cache_path",
+      "method": "public static string get_temporaryCachePath()",
+      "rva": 114356068,
+      "signature": "ff4301d1fe5703a9f44f04a954c302f0"
+    },
+    {
+      "name": "unity_version",
+      "method": "public static string get_unityVersion()",
+      "rva": 114429760,
+      "signature": "ff4301d1fe5703a9f44f04a9d4c202b0"
+    }
+  ]
+}

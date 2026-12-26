@@ -1,0 +1,26 @@
+cmake_minimum_required(VERSION 3.21)
+project(so2_cheat LANGUAGES CXX C)
+
+if(NOT WIN32)
+    message(FATAL_ERROR "The host targets require Windows x64.")
+endif()
+if(NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
+    message(FATAL_ERROR "Configure an x64 toolchain (Visual Studio: -A x64).")
+endif()
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+if(MSVC)
+    set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+    add_compile_options($<$<COMPILE_LANGUAGE:CXX>:/utf-8>)
+else()
+    enable_language(ASM)
+    add_compile_options(-masm=intel -Wno-unknown-attributes -Wno-unused-parameter)
+endif()
+
+# Project headers use paths relative to this root; vendor targets export theirs.
+include_directories("${PROJECT_SOURCE_DIR}")
+include(cmake/dependencies.cmake)
+include(cmake/targets.cmake)
+set_target_properties(so2_cheat PROPERTIES OUTPUT_NAME "so2_cheat_v136" PREFIX "")

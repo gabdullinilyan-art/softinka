@@ -1,0 +1,4822 @@
+{
+  "source_url": "https://standoff-2.com/skins-new.php?command=getModelInfo",
+  "retrieved_utc": "2026-10-23T02:59:46.479848+00:00",
+  "notes": "Third-party community snapshot; image filename matched to exact SkinId. Blank rarity is unknown.",
+  "records": [
+    {
+      "id": 3000,
+      "name": "Gloves \"Phoenix Risen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3001,
+      "name": "Gloves \"Autumn\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3002,
+      "name": "Gloves \"Geometric\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3003,
+      "name": "Gloves \"Retro Wave\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3004,
+      "name": "Gloves \"Living Flame\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3005,
+      "name": "Gloves \"Neuro\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3006,
+      "name": "Gloves \"Burning Fists\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3007,
+      "name": "Gloves \"Punk\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3008,
+      "name": "Gloves \"Champion\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3009,
+      "name": "Gloves \"Steam Rider\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3010,
+      "name": "Gloves \"Year Of The Tiger\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3011,
+      "name": "Gloves \"Acid\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3012,
+      "name": "Gloves \"Camo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3013,
+      "name": "Gloves \"Fossil\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3014,
+      "name": "Gloves \"Handcraft\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3015,
+      "name": "Gloves \"Raider\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3016,
+      "name": "Gloves \"Thug\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3017,
+      "name": "Gloves \"Templar\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3018,
+      "name": "Gloves \"X-Ray\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3019,
+      "name": "Gloves \"Onyx\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3020,
+      "name": "Gloves \"Tan Hide\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3021,
+      "name": "Gloves \"Dragon Scale\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3022,
+      "name": "Gloves \"Royal Rose\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3023,
+      "name": "Gloves \"Flux\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3024,
+      "name": "Gloves \"Shatter\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3025,
+      "name": "Gloves \"Haunt\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3026,
+      "name": "Gloves \"Plague\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3027,
+      "name": "Gloves \"Mortal Veil\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3028,
+      "name": "Gloves \"Immolation\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3030,
+      "name": "Gloves \"Stream\"",
+      "rarity": ""
+    },
+    {
+      "id": 3031,
+      "name": "Gloves \"Artificer\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3032,
+      "name": "Gloves \"Dragon Glass\"",
+      "rarity": ""
+    },
+    {
+      "id": 3033,
+      "name": "Gloves \"Mimicry\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 3034,
+      "name": "Gloves \"Rebellion\"",
+      "rarity": ""
+    },
+    {
+      "id": 3035,
+      "name": "Gloves \"Utility\"",
+      "rarity": ""
+    },
+    {
+      "id": 3036,
+      "name": "Gloves \"Ironclad\"",
+      "rarity": ""
+    },
+    {
+      "id": 3037,
+      "name": "Gloves \"Spectral\"",
+      "rarity": ""
+    },
+    {
+      "id": 3038,
+      "name": "Gloves \"Gangster\"",
+      "rarity": ""
+    },
+    {
+      "id": 3039,
+      "name": "Gloves \"Polymer\"",
+      "rarity": ""
+    },
+    {
+      "id": 3040,
+      "name": "Gloves \"Hanami\"",
+      "rarity": ""
+    },
+    {
+      "id": 3041,
+      "name": "Gloves \"Feral\"",
+      "rarity": ""
+    },
+    {
+      "id": 3042,
+      "name": "Gloves \"Marble\"",
+      "rarity": ""
+    },
+    {
+      "id": 3043,
+      "name": "Gloves \"Slash\"",
+      "rarity": ""
+    },
+    {
+      "id": 3044,
+      "name": "Gloves \"Frond\"",
+      "rarity": ""
+    },
+    {
+      "id": 3045,
+      "name": "Gloves \"Spray\"",
+      "rarity": ""
+    },
+    {
+      "id": 3046,
+      "name": "Gloves \"Flicker\"",
+      "rarity": ""
+    },
+    {
+      "id": 11001,
+      "name": "G22 \"Pixel Camouflage\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 11002,
+      "name": "G22 \"Nest\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 11005,
+      "name": "G22 \"Pattern\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 11006,
+      "name": "G22 \"Inferno\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 11008,
+      "name": "G22 \"Frost Wyrm\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 12001,
+      "name": "USP \"Genesis\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 12002,
+      "name": "USP \"2 Years\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 12003,
+      "name": "USP \"2 Years Red\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 13001,
+      "name": "P350 \"Neon\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 13002,
+      "name": "P350 \"Savannah\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 13003,
+      "name": "P350 \"Forest Spirit\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 13004,
+      "name": "P350 \"Rally\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 13005,
+      "name": "P350 \"Skull\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 15001,
+      "name": "Desert Eagle \"Morgan\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 15002,
+      "name": "Desert Eagle \"Blood\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 15003,
+      "name": "Desert Eagle \"Predator\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 15004,
+      "name": "Desert Eagle \"Red Dragon\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 15005,
+      "name": "Desert Eagle \"Winner\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 15006,
+      "name": "Desert Eagle \"Dragon Glass\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 15007,
+      "name": "Desert Eagle \"Thunder\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 32001,
+      "name": "UMP45 \"Cyberpunk\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 32002,
+      "name": "UMP45 \"Pixel\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 32003,
+      "name": "UMP45 \"Shark\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 32004,
+      "name": "UMP45 \"Winged\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 32005,
+      "name": "UMP45 \"Beast\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 32006,
+      "name": "UMP45 \"Iron\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 34001,
+      "name": "MP7 \"Offroad\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 34002,
+      "name": "MP7 \"Arcade\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 34003,
+      "name": "MP7 \"2 Years\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 34004,
+      "name": "MP7 \"2 Years Red\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 35001,
+      "name": "P90 \"Radiation\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 35002,
+      "name": "P90 \"Ghoul\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 35003,
+      "name": "P90 \"Fissure\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 35004,
+      "name": "P90 \"Pilot\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 41101,
+      "name": "G22 \"Relic\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 41102,
+      "name": "G22 \"Starfall\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 41201,
+      "name": "USP \"Fiend\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 41212,
+      "name": "USP \"Pisces\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 41502,
+      "name": "Desert Eagle \"Ace\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 41601,
+      "name": "TEC-9 \"Aurora\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 41605,
+      "name": "TEC-9 \"Fable\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 41701,
+      "name": "F/S \"Venom\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 41703,
+      "name": "F/S \"Tactical\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 43201,
+      "name": "UMP45 \"Pixel V2\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 43202,
+      "name": "UMP45 \"Cerberus\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 43401,
+      "name": "MP7 \"Thorn\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 43402,
+      "name": "MP7 \"Lich\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 43502,
+      "name": "P90 \"Jungle\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 44002,
+      "name": "AKR \"Treasure Hunter\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 44003,
+      "name": "AKR \"Tiger\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 44004,
+      "name": "AKR \"Sport\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 44005,
+      "name": "AKR \"Necromancer\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 44006,
+      "name": "AKR \"Carbon\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 44007,
+      "name": "AKR \"2 Years Red\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 44401,
+      "name": "AKR \"Worm\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 44601,
+      "name": "M4 \"Lizard\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 44603,
+      "name": "M4 \"Samurai\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 44901,
+      "name": "FN FAL \"Leather\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 44902,
+      "name": "FN FAL \"Acid Carbon\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 44903,
+      "name": "FN FAL \"Tactical\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 45001,
+      "name": "AKR12 \"Railgun\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 45002,
+      "name": "AKR12 \"Pixel Camouflage\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 45003,
+      "name": "AKR12 \"Mechanic\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 45004,
+      "name": "AKR12 \"Aurora\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 45301,
+      "name": "M110 \"Cyber\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 45302,
+      "name": "SM1014 \"Blaster\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 46001,
+      "name": "M4 \"Predator\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 46002,
+      "name": "M4 \"Necromancer\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 46003,
+      "name": "M4 \"Tiger\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 46006,
+      "name": "M4 \"PRO\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 46007,
+      "name": "M4 \"Grand Prix\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 47001,
+      "name": "M16 \"Camouflage\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 47002,
+      "name": "M16 \"Winged\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 47003,
+      "name": "M16 \"Facet\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 47502,
+      "name": "Butterfly \"Legacy\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 47503,
+      "name": "Butterfly \"Dragon Glass\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 47504,
+      "name": "Butterfly \"Black Widow\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 47505,
+      "name": "Butterfly \"Starfall\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 48001,
+      "name": "FAMAS \"Beagle\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 48002,
+      "name": "FAMAS \"Fury\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 48003,
+      "name": "FAMAS \"Hull\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 51001,
+      "name": "AWM \"Sport\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 51002,
+      "name": "AWM \"Phoenix\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 51003,
+      "name": "AWM \"Gear\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 51004,
+      "name": "AWM \"Scratch\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 51006,
+      "name": "AWM \"Sport V2\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 51007,
+      "name": "AWM \"Genesis\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 51008,
+      "name": "AWM \"2 Years Red\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 51601,
+      "name": "TEC-9 \"Splinter Storm\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 51701,
+      "name": "F/S \"Camo Storm\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 52001,
+      "name": "M40 \"Quake\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 52002,
+      "name": "M40 \"PRO\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 52003,
+      "name": "M40 \"Beagle\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 54401,
+      "name": "AKR \"Fabric Storm\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 54601,
+      "name": "M4 \"Pixel Storm\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 57501,
+      "name": "Butterfly \"Fire Storm\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 61101,
+      "name": "G22 \"Frozen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 61201,
+      "name": "USP \"Stone Cold\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 61601,
+      "name": "TEC-9 \"Necromancer\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 62001,
+      "name": "SM1014 \"Facet\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 62002,
+      "name": "SM1014 \"Pathfinder\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 62003,
+      "name": "SM1014 \"Necromancer\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 62004,
+      "name": "SM1014 \"Northern Camouflage\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 62005,
+      "name": "SM1014 \"Quake\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 62006,
+      "name": "SM1014 \"Branches\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 63401,
+      "name": "MP7 \"Winter Sport\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 65101,
+      "name": "AWM \"Winter Sport\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 65201,
+      "name": "M40 \"Arctic\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 65202,
+      "name": "M40 \"Winter Track\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 66201,
+      "name": "SM1014 \"Arctic\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 67701,
+      "name": "Flip \"Dragon Glass\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 67702,
+      "name": "Flip \"Arctic\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 67703,
+      "name": "Flip \"Stone Cold\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 67704,
+      "name": "Flip \"Vortex\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 67705,
+      "name": "Flip \"Frozen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71001,
+      "name": "M9 Bayonet \"Blue Blood\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71002,
+      "name": "M9 Bayonet \"Ancient\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71003,
+      "name": "M9 Bayonet \"Scratch\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71004,
+      "name": "M9 Bayonet \"Universe\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71005,
+      "name": "M9 Bayonet \"Dragon Glass\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71103,
+      "name": "G22 \"Monster\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 71104,
+      "name": "G22 \"White Carbon\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 71306,
+      "name": "P350 \"Radiation\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 71607,
+      "name": "TEC-9 \"Reactor\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 71701,
+      "name": "F/S \"Poison\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 71702,
+      "name": "F/S \"Zone\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 72002,
+      "name": "Karambit \"Claw\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 72003,
+      "name": "Karambit \"Gold\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 72004,
+      "name": "Karambit \"Dragon Glass\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 72006,
+      "name": "Karambit \"Scratch\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 72007,
+      "name": "Karambit \"Universe\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 73002,
+      "name": "jKommando \"Ancient\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 73003,
+      "name": "jKommando \"Reaper\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 73004,
+      "name": "jKommando \"Floral\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 73006,
+      "name": "jKommando \"Luxury\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 73208,
+      "name": "UMP45 \"Gas\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 73209,
+      "name": "UMP45 \"White Carbon\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 73611,
+      "name": "MP5 \"Reactor\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 73612,
+      "name": "MP5 \"Zone\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 74800,
+      "name": "FAMAS \"Monster\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 75205,
+      "name": "M40 \"Monster\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 76218,
+      "name": "FabM \"Reactor\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 77813,
+      "name": "Kunai \"Bone\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 77814,
+      "name": "Kunai \"Luxury\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 77815,
+      "name": "Kunai \"Poison\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 77816,
+      "name": "Kunai \"Radiation\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 77817,
+      "name": "Kunai \"Reaper\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 81107,
+      "name": "G22 \"Carbon\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 81108,
+      "name": "G22 \"Yellow Line\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 81200,
+      "name": "USP \"Geometric\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 81214,
+      "name": "USP \"Line\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 81215,
+      "name": "USP \"Ray\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 81300,
+      "name": "P350 \"Autumn\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 81323,
+      "name": "P350 \"Nano\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 81613,
+      "name": "TEC-9 \"Dalmatian\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 81700,
+      "name": "F/S \"Rush\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 81726,
+      "name": "F/S \"Wraith\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 83200,
+      "name": "UMP45 \"Geometric\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 83201,
+      "name": "UMP45 \"Spirit\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 83400,
+      "name": "MP7 \"Revival\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 83410,
+      "name": "MP7 \"Graffiti\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 83411,
+      "name": "MP7 \"Banana\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 83512,
+      "name": "P90 \"Samurai\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 84400,
+      "name": "AKR12 \"Geometric\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 84402,
+      "name": "AKR \"Dragon\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 84403,
+      "name": "AKR \"Nano\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 84500,
+      "name": "AKR12 \"Carbon\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 84501,
+      "name": "AKR12 \"Spring\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 84600,
+      "name": "M4 \"Revival\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 84624,
+      "name": "M4 \"Night Wolf\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 84800,
+      "name": "FAMAS \"Autumn\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 84900,
+      "name": "FN FAL \"Phoenix Risen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 84906,
+      "name": "FN FAL \"Aquamarine\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 85104,
+      "name": "AWM \"Treasure Hunter\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 85127,
+      "name": "AWM \"Dragon\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 85300,
+      "name": "M110 \"Transition\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 86216,
+      "name": "SM1014 \"Wave\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 86300,
+      "name": "FabM \"Flight\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 86317,
+      "name": "FabM \"Waste\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 86318,
+      "name": "FabM \"Parrot\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 87919,
+      "name": "Scorpion \"Veil\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 87920,
+      "name": "Scorpion \"Sea Eye\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 87921,
+      "name": "Scorpion \"Scratch\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 87922,
+      "name": "Scorpion \"Starfall\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 91300,
+      "name": "P350 \"Blizzard\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 93400,
+      "name": "MP7 \"Blizzard\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 93500,
+      "name": "P90 \"Iron Will\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 93600,
+      "name": "MP5 \"Northern Fury\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 94400,
+      "name": "AKR12 \"Flow\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 94700,
+      "name": "M16 \"Iron Will\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 95100,
+      "name": "AWM \"Polar Night\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 95300,
+      "name": "M110 \"Flow\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 97100,
+      "name": "M9 Bayonet \"Frozen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97200,
+      "name": "Karambit \"Cold Flame\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97201,
+      "name": "Karambit \"Frozen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97203,
+      "name": "Karambit \"Snow Camo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97300,
+      "name": "jKommando \"Frozen\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97500,
+      "name": "Butterfly \"Cold Flame\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97700,
+      "name": "Flip \"Snow Camo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97800,
+      "name": "Kunai \"Cold Flame\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97801,
+      "name": "Kunai \"Snow Camo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 97900,
+      "name": "Scorpion \"Cold Flame\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 101300,
+      "name": "P350 \"4 Years\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 103200,
+      "name": "UMP45 \"4 Years\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 103500,
+      "name": "MP5 \"4 Years\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 104400,
+      "name": "AKR12 \"4 Years\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 104700,
+      "name": "M16 \"4 Years\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 121100,
+      "name": "G22 \"Scale\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 121200,
+      "name": "USP \"Chameleon\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 121300,
+      "name": "P350 \"Oni\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 121500,
+      "name": "Desert Eagle \"Orochi\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 121600,
+      "name": "TEC-9 \"Tropic\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 123200,
+      "name": "UMP45 \"Peaceful Dream\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 123400,
+      "name": "MP7 \"Palace\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 124300,
+      "name": "M4A1 \"Bubblegum\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 124301,
+      "name": "M4A1 \"Kitsune\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 124400,
+      "name": "AKR \"Scale\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 124500,
+      "name": "AKR12 \"Roar\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 124600,
+      "name": "M4 \"Demon\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 124800,
+      "name": "FAMAS \"Anger\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 125100,
+      "name": "AWM \"BOOM\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 125101,
+      "name": "AWM \"Elevation\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 125200,
+      "name": "M40 \"Cursed Fire\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 126201,
+      "name": "SM1014 \"Tropic\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 126300,
+      "name": "FabM \"Cursed Fire\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 126400,
+      "name": "M60 \"Grunge\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 126401,
+      "name": "M60 \"Steam Beast\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 131500,
+      "name": "Desert Eagle \"Yakuza\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 131700,
+      "name": "F/S \"Enforcer\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 133500,
+      "name": "P90 \"R.O.N.I.N. mk9\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 133501,
+      "name": "P90 \"Z-50 F.U.J.I.N.\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 134300,
+      "name": "M4A1 \"K.I.N.G. v7.03\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 134500,
+      "name": "AKR12 \"Armored\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 134501,
+      "name": "AKR12 \"Transistor\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 134600,
+      "name": "M4 \"R.0.N.I.N. mk56\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 134700,
+      "name": "M16 \"Triumphant\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 135300,
+      "name": "M110 \"Z-07 M.A.R.K.S.M.A.N.\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 136400,
+      "name": "M60 \"Mecha\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 136401,
+      "name": "M60 \"Y-20 R.A.I.J.I.N.\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 138000,
+      "name": "Tanto \"Dojo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 138001,
+      "name": "Tanto \"Yakuza\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 138002,
+      "name": "Tanto \"Malachite\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 138003,
+      "name": "Tanto \"Pearl Abyss\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 138004,
+      "name": "Tanto \"Transistor\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 138005,
+      "name": "Tanto \"Flow\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 141600,
+      "name": "TEC-9 \"Restless\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 141700,
+      "name": "F/S \"Demonic Fog\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 144300,
+      "name": "M4A1 \"immortal\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 144400,
+      "name": "AKR \"Night Fury\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 145300,
+      "name": "M110 \"Celestial Beast\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 146300,
+      "name": "FabM \"Death Herald\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 146400,
+      "name": "M60 \"Demonic Fog\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 148000,
+      "name": "Tanto \"Restless\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 151600,
+      "name": "TEC-9 \"Royal Frost\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 151700,
+      "name": "F/S \"Royal Frost\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 154300,
+      "name": "M4A1 \"Year Of The Tiger\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 154800,
+      "name": "FAMAS \"Christmas Symbol\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 154900,
+      "name": "FN FAL \"Christmas Symbol\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 155200,
+      "name": "M40 \"Thief Of The Christmas\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 155300,
+      "name": "M110 \"Year Of The Tiger\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 156300,
+      "name": "FabM \"Thief Of The Christmas\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 157100,
+      "name": "M9 Bayonet \"Kumo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157200,
+      "name": "Karambit \"Year Of The Tiger\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157300,
+      "name": "jKommando \"Augustite\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157500,
+      "name": "Butterfly \"Kumo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157700,
+      "name": "Flip \"Holiday Frost\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157800,
+      "name": "Kunai \"Augustite\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 157900,
+      "name": "Scorpion \"Holiday Frost\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 158000,
+      "name": "Tanto \"Year Of The Tiger\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 161200,
+      "name": "USP \"Stickerbomb\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 161600,
+      "name": "TEC-9 \"Stickerbomb\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 163400,
+      "name": "MP7 \"Stickerbomb\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 165100,
+      "name": "AWM \"Stickerbomb\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 165200,
+      "name": "M40 \"Stickerbomb\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 165300,
+      "name": "M110 \"Stickerbomb\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 170001,
+      "name": "AKR \"Tag King\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 170002,
+      "name": "AKR12 \"Steam Beast\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 170003,
+      "name": "Desert Eagle \"Piranha\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 170004,
+      "name": "Desert Eagle \"Glory\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 170005,
+      "name": "FabM \"BOOM\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 170006,
+      "name": "FAMAS \"Gunsmoke\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 170007,
+      "name": "F/S \"Zap\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 170008,
+      "name": "G22 \"Casual\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 170009,
+      "name": "M4A1 \"Sour\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 170010,
+      "name": "M16 \"Needle\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 170011,
+      "name": "M40 \"Grip\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 170012,
+      "name": "M60 \"Turret\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 170013,
+      "name": "M110 \"Pursuit\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 170014,
+      "name": "SM1014 \"Bolt\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 170015,
+      "name": "MP5 \"Dusk\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 170016,
+      "name": "MP7 \"Dawn\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 170017,
+      "name": "P90 \"Oops\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 170018,
+      "name": "P350 \"Tag King\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 170019,
+      "name": "TEC-9 \"Needle\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 170020,
+      "name": "USP \"Purple Camo\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 170021,
+      "name": "Dual Daggers \"Acid\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 170022,
+      "name": "Dual Daggers \"Demonic Steel\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 170023,
+      "name": "Dual Daggers \"Grunge\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 170024,
+      "name": "Dual Daggers \"Molten\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180000,
+      "name": "Dual Daggers \"Harmony\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180001,
+      "name": "AKR \"Scylla\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180002,
+      "name": "AWM \"Poseidon\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 180003,
+      "name": "FabM \"Hercules\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 180004,
+      "name": "M4 \"Minotaur\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 180005,
+      "name": "M40 \"Constellations\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180006,
+      "name": "M60 \"Ares\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 180007,
+      "name": "M110 \"Themis\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 180008,
+      "name": "MAC10 \"Argo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180009,
+      "name": "MAC10 \"Constellations\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180010,
+      "name": "MP5 \"Gorgon\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180011,
+      "name": "SPAS \"Griffin\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 180012,
+      "name": "SPAS \"Zeus\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 180013,
+      "name": "F/S \"Octopus\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180014,
+      "name": "SM1014 \"Fatal Combo\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180015,
+      "name": "TEC-9 \"Splash\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 180016,
+      "name": "AKR12 \"Carving\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 180017,
+      "name": "FN FAL \"Basilisk\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 180018,
+      "name": "M4A1 \"Mermaid\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180019,
+      "name": "M16 \"Muraena\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180020,
+      "name": "MAC10 \"Fatal Combo\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180021,
+      "name": "SPAS \"Octopus\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 180022,
+      "name": "Kukri \"Ares\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180023,
+      "name": "Kukri \"Prophet\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180024,
+      "name": "Kukri \"Gold Trim\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180025,
+      "name": "Kukri \"Antique Silver\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180026,
+      "name": "Kukri \"Constellations\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180027,
+      "name": "Kukri \"Divine Power\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 180028,
+      "name": "Dual Daggers \"Jaws\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 190001,
+      "name": "AKR12 \"Riot\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 190002,
+      "name": "Desert Eagle \"Infection\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 190003,
+      "name": "FAMAS \"Handcraft\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 190004,
+      "name": "MAC10 \"Melt Away\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 190005,
+      "name": "P350 \"Raider\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 190006,
+      "name": "SPAS \"Raider\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 200001,
+      "name": "M4 \"Sunset\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200002,
+      "name": "UMP45 \"Luminous\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 200003,
+      "name": "SPAS \"Vibe\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 200004,
+      "name": "MP7 \"Space Blaster\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 200005,
+      "name": "MP5 \"Space Blaster\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 200006,
+      "name": "P90 \"Purple Mist\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 200007,
+      "name": "M16 \"Retro Arcade\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 200008,
+      "name": "MAC10 \"Purple Mist\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 200009,
+      "name": "AKR \"Digital Burst\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 200010,
+      "name": "USP \"Digital Burst\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 200011,
+      "name": "Karambit \"Purple Camo\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200012,
+      "name": "M9 Bayonet \"Digital Burst\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200013,
+      "name": "Kukri \"Digital Burst\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200014,
+      "name": "Kunai \"Prism\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200015,
+      "name": "jKommando \"Prism\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200016,
+      "name": "Tanto \"Retro Arcade\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 200017,
+      "name": "Dual Daggers \"Retro Arcade\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 220001,
+      "name": "MAC10 \"Noxious\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 220002,
+      "name": "MP5 \"Vector\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 220003,
+      "name": "M40 \"Impale\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 220004,
+      "name": "M110 \"Tech Shard\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 220005,
+      "name": "SPAS \"Vesper Haze\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 220006,
+      "name": "FN FAL \"Red-Hot\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 220007,
+      "name": "P350 \"Rhino\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 220008,
+      "name": "M4 \"Powergame\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 220009,
+      "name": "USP \"Ignite\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 220010,
+      "name": "MP7 \"Precision\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 220011,
+      "name": "AKR \"Evolution\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 220012,
+      "name": "AWM \"Kings\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 220013,
+      "name": "TEC-9 \"Tie Dye\"",
+      "rarity": ""
+    },
+    {
+      "id": 220014,
+      "name": "MAC10 \"Shogun Stripes\"",
+      "rarity": ""
+    },
+    {
+      "id": 220015,
+      "name": "Berettas \"Soul Devourer\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 220016,
+      "name": "Berettas \"Damascus\"",
+      "rarity": ""
+    },
+    {
+      "id": 220017,
+      "name": "P90 \"Clash\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 220018,
+      "name": "SPAS \"Taint\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 220019,
+      "name": "M16 \"Shogun Stripes\"",
+      "rarity": ""
+    },
+    {
+      "id": 220020,
+      "name": "Desert Eagle \"Venator\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 220021,
+      "name": "Stiletto \"Soul Devourer\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 220022,
+      "name": "Stiletto \"Viper\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 220023,
+      "name": "Stiletto \"Tie Dye\"",
+      "rarity": ""
+    },
+    {
+      "id": 220024,
+      "name": "Stiletto \"Damascus\"",
+      "rarity": ""
+    },
+    {
+      "id": 230001,
+      "name": "AKR12 \"Ashbringer\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 230002,
+      "name": "F/S \"Ophidian\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 230003,
+      "name": "G22 \"Lion lord\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 230004,
+      "name": "M4A1 \"Paladin\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 230005,
+      "name": "M40 \"Wyvern\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 230006,
+      "name": "MAC10 \"Wild Rage\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 230007,
+      "name": "P90 \"Dragon Flame\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 230008,
+      "name": "SPAS \"Unicorn\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 230009,
+      "name": "UMP45 \"Warchief\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 230010,
+      "name": "USP \"Griffin\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 230011,
+      "name": "Berettas \"Blazing Maw\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 230012,
+      "name": "Berettas \"Royal Rose\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240001,
+      "name": "TEC-9 \"Glitch\"",
+      "rarity": ""
+    },
+    {
+      "id": 240002,
+      "name": "FabM \"Cranium\"",
+      "rarity": ""
+    },
+    {
+      "id": 240003,
+      "name": "M60 \"Spaceware\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240004,
+      "name": "Berettas \"Hexagon\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240005,
+      "name": "FAMAS \"Stellar Blitz\"",
+      "rarity": ""
+    },
+    {
+      "id": 240006,
+      "name": "AWM \"Xenoguard\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240007,
+      "name": "Butterfly \"Glitch\"",
+      "rarity": ""
+    },
+    {
+      "id": 240008,
+      "name": "Kunai \"Glitch\"",
+      "rarity": ""
+    },
+    {
+      "id": 240009,
+      "name": "Tanto \"Glitch\"",
+      "rarity": ""
+    },
+    {
+      "id": 240010,
+      "name": "Scorpion \"Magnalium\"",
+      "rarity": ""
+    },
+    {
+      "id": 240011,
+      "name": "Flip \"Magnalium\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240012,
+      "name": "Stiletto \"Flux\"",
+      "rarity": ""
+    },
+    {
+      "id": 240013,
+      "name": "AWM \"Nebula\"",
+      "rarity": ""
+    },
+    {
+      "id": 240014,
+      "name": "Karambit \"Nebula\"",
+      "rarity": ""
+    },
+    {
+      "id": 240015,
+      "name": "P90 \"Nebula\"",
+      "rarity": ""
+    },
+    {
+      "id": 240016,
+      "name": "MP7 \"Ridge\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240017,
+      "name": "FN FAL \"Scaleskitter\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 240018,
+      "name": "UMP45 \"Arid\"",
+      "rarity": ""
+    },
+    {
+      "id": 240019,
+      "name": "MAC10 \"Arid\"",
+      "rarity": ""
+    },
+    {
+      "id": 240020,
+      "name": "P350 \"Sandspirit\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240021,
+      "name": "SM1014 \"Serpent\"",
+      "rarity": ""
+    },
+    {
+      "id": 240022,
+      "name": "M4A1 \"Serpent\"",
+      "rarity": ""
+    },
+    {
+      "id": 240023,
+      "name": "M110 \"Harbinger\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 240024,
+      "name": "Desert Eagle \"Dust Devil\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240025,
+      "name": "USP \"Mirage Menace\"",
+      "rarity": ""
+    },
+    {
+      "id": 240026,
+      "name": "M16 \"Dust Devil\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 240027,
+      "name": "AKR \"Mirage Menace\"",
+      "rarity": ""
+    },
+    {
+      "id": 240028,
+      "name": "Desert Eagle \"Aureate\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240029,
+      "name": "Fang \"Flare\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240030,
+      "name": "Fang \"Serpent\"",
+      "rarity": ""
+    },
+    {
+      "id": 240031,
+      "name": "Fang \"Obsidian\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240032,
+      "name": "Fang \"Relic\"",
+      "rarity": ""
+    },
+    {
+      "id": 240033,
+      "name": "Fang \"Aureate\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240034,
+      "name": "Fang \"Damascus\"",
+      "rarity": ""
+    },
+    {
+      "id": 240035,
+      "name": "MP5 \"Insanity\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240036,
+      "name": "M60 \"Quantum\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240037,
+      "name": "Berettas \"Hybrid\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240038,
+      "name": "FabM \"Tindalos\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240039,
+      "name": "G22 \"Haunt\"",
+      "rarity": ""
+    },
+    {
+      "id": 240040,
+      "name": "M40 \"Venom Shade\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240041,
+      "name": "F/S \"Hellspawn\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240042,
+      "name": "P90 \"Revenant\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240043,
+      "name": "AKR12 \"Haunt\"",
+      "rarity": ""
+    },
+    {
+      "id": 240044,
+      "name": "M4 \"N-Kai\"",
+      "rarity": ""
+    },
+    {
+      "id": 240045,
+      "name": "Fang \"Haunt\"",
+      "rarity": ""
+    },
+    {
+      "id": 240046,
+      "name": "TEC-9 \"Verglas\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240047,
+      "name": "FN FAL \"Verglas\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240048,
+      "name": "FAMAS \"Snow Storm\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240049,
+      "name": "Berettas \"Lumos Shard\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240050,
+      "name": "M16 \"Bigfoot\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240051,
+      "name": "AKR \"Icewing\"",
+      "rarity": "Epic"
+    },
+    {
+      "id": 240052,
+      "name": "MP7 \"Festal Wrap\"",
+      "rarity": ""
+    },
+    {
+      "id": 240053,
+      "name": "AWM \"Festal Wrap\"",
+      "rarity": ""
+    },
+    {
+      "id": 240054,
+      "name": "P350 \"Festal Wrap\"",
+      "rarity": ""
+    },
+    {
+      "id": 240055,
+      "name": "SM1014 \"Freezing Gasp\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240056,
+      "name": "jKommando \"Blight\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240058,
+      "name": "Fang \"Saphira\"",
+      "rarity": ""
+    },
+    {
+      "id": 240059,
+      "name": "Butterfly \"Saphira\"",
+      "rarity": ""
+    },
+    {
+      "id": 240060,
+      "name": "Dual Daggers \"Frost Nova\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240061,
+      "name": "Tanto \"Frost Nova\"",
+      "rarity": "Arcane"
+    },
+    {
+      "id": 240062,
+      "name": "Stiletto \"Dark Shiver\"",
+      "rarity": ""
+    },
+    {
+      "id": 240063,
+      "name": "M9 Bayonet \"Dark Shiver\"",
+      "rarity": ""
+    },
+    {
+      "id": 240064,
+      "name": "Sting \"Mimicry\"",
+      "rarity": ""
+    },
+    {
+      "id": 240065,
+      "name": "Sting \"Meld\"",
+      "rarity": ""
+    },
+    {
+      "id": 240066,
+      "name": "Sting \"Corrode\"",
+      "rarity": ""
+    },
+    {
+      "id": 240067,
+      "name": "Sting \"Fleck\"",
+      "rarity": ""
+    },
+    {
+      "id": 240068,
+      "name": "Sting \"Shroud\"",
+      "rarity": ""
+    },
+    {
+      "id": 240069,
+      "name": "Sting \"Oil Sheen\"",
+      "rarity": ""
+    },
+    {
+      "id": 240070,
+      "name": "Sting \"Temper Shades\"",
+      "rarity": ""
+    },
+    {
+      "id": 240071,
+      "name": "MAC10 \"Corrode\"",
+      "rarity": ""
+    },
+    {
+      "id": 240072,
+      "name": "USP \"Corrode\"",
+      "rarity": ""
+    },
+    {
+      "id": 240073,
+      "name": "M110 \"Reach Keeper\"",
+      "rarity": ""
+    },
+    {
+      "id": 240074,
+      "name": "VAL \"Forge\"",
+      "rarity": ""
+    },
+    {
+      "id": 240075,
+      "name": "F/S \"Toxic\"",
+      "rarity": ""
+    },
+    {
+      "id": 240076,
+      "name": "UMP45 \"Industrial\"",
+      "rarity": ""
+    },
+    {
+      "id": 240077,
+      "name": "M60 \"Fatal\"",
+      "rarity": ""
+    },
+    {
+      "id": 240078,
+      "name": "SPAS \"Dangerous\"",
+      "rarity": ""
+    },
+    {
+      "id": 240079,
+      "name": "P90 \"Fusion Core\"",
+      "rarity": ""
+    },
+    {
+      "id": 240080,
+      "name": "VAL \"Oil Sheen\"",
+      "rarity": ""
+    },
+    {
+      "id": 240081,
+      "name": "Desert Eagle \"Fusion Core\"",
+      "rarity": ""
+    },
+    {
+      "id": 240082,
+      "name": "M4A1 \"Ferocity\"",
+      "rarity": ""
+    },
+    {
+      "id": 240083,
+      "name": "FabM \"Vein\"",
+      "rarity": ""
+    },
+    {
+      "id": 240084,
+      "name": "P350 \"Vitrum\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 240085,
+      "name": "FAMAS \"Battle Steel\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 240086,
+      "name": "Berettas \"Artifacts\"",
+      "rarity": "Common"
+    },
+    {
+      "id": 240087,
+      "name": "UMP45 \"VHS\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 240088,
+      "name": "P90 \"Cold Lead\"",
+      "rarity": ""
+    },
+    {
+      "id": 240089,
+      "name": "MP5 \"Silver-Plated\"",
+      "rarity": ""
+    },
+    {
+      "id": 240090,
+      "name": "F/S \"Corrosion\"",
+      "rarity": "Uncommon"
+    },
+    {
+      "id": 240091,
+      "name": "M4 \"Flock\"",
+      "rarity": ""
+    },
+    {
+      "id": 240092,
+      "name": "Desert Eagle \"Violet Flame\"",
+      "rarity": "Rare"
+    },
+    {
+      "id": 240093,
+      "name": "M4A1 \"Stainless\"",
+      "rarity": ""
+    },
+    {
+      "id": 240094,
+      "name": "VAL \"Joker\"",
+      "rarity": ""
+    },
+    {
+      "id": 240095,
+      "name": "USP \"Ghosts\"",
+      "rarity": ""
+    },
+    {
+      "id": 240096,
+      "name": "M40 \"Disguise\"",
+      "rarity": ""
+    },
+    {
+      "id": 240097,
+      "name": "G22 \"Flock\"",
+      "rarity": ""
+    },
+    {
+      "id": 240098,
+      "name": "TEC-9 \"Disguise\"",
+      "rarity": ""
+    },
+    {
+      "id": 240099,
+      "name": "MP7 \"Fright\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 240100,
+      "name": "AKR12 \"Mimicry\"",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 240101,
+      "name": "VAL \"Gilded Gale\"",
+      "rarity": ""
+    },
+    {
+      "id": 240102,
+      "name": "AWM \"Hohei Taisho\"",
+      "rarity": ""
+    },
+    {
+      "id": 240103,
+      "name": "M40 \"Daybreak\"",
+      "rarity": ""
+    },
+    {
+      "id": 240104,
+      "name": "SM1014 \"Triton\"",
+      "rarity": ""
+    },
+    {
+      "id": 240105,
+      "name": "MP5 \"Water Gun\"",
+      "rarity": ""
+    },
+    {
+      "id": 240106,
+      "name": "FN FAL \"Dusk Tide\"",
+      "rarity": ""
+    },
+    {
+      "id": 240107,
+      "name": "VAL \"Solstice\"",
+      "rarity": ""
+    },
+    {
+      "id": 240108,
+      "name": "M16 \"Sea Glint\"",
+      "rarity": ""
+    },
+    {
+      "id": 240109,
+      "name": "Dual Daggers \"Tiki\"",
+      "rarity": ""
+    },
+    {
+      "id": 240110,
+      "name": "Kukri \"Sea Glint\"",
+      "rarity": ""
+    },
+    {
+      "id": 240111,
+      "name": "Karambit \"Pelagia\"",
+      "rarity": ""
+    },
+    {
+      "id": 240112,
+      "name": "Scorpion \"Ahau\"",
+      "rarity": ""
+    },
+    {
+      "id": 240113,
+      "name": "Sting \"Pelagia\"",
+      "rarity": ""
+    },
+    {
+      "id": 240114,
+      "name": "Tanto \"Solstice\"",
+      "rarity": ""
+    },
+    {
+      "id": 240115,
+      "name": "MAC10 \"Ruby Shadow\"",
+      "rarity": ""
+    },
+    {
+      "id": 240116,
+      "name": "F/S \"Polymer\"",
+      "rarity": ""
+    },
+    {
+      "id": 240117,
+      "name": "Berettas \"Construction Sector\"",
+      "rarity": ""
+    },
+    {
+      "id": 240118,
+      "name": "FAMAS \"Oxide\"",
+      "rarity": ""
+    },
+    {
+      "id": 240119,
+      "name": "MP7 \"Rebellion\"",
+      "rarity": ""
+    },
+    {
+      "id": 240120,
+      "name": "P350 \"Gearshift\"",
+      "rarity": ""
+    },
+    {
+      "id": 240121,
+      "name": "M40 \"Skyfall\"",
+      "rarity": ""
+    },
+    {
+      "id": 240122,
+      "name": "VAL \"Night City\"",
+      "rarity": ""
+    },
+    {
+      "id": 240123,
+      "name": "TEC-9 \"Gangster\"",
+      "rarity": ""
+    },
+    {
+      "id": 240124,
+      "name": "M4 \"Ironclad\"",
+      "rarity": ""
+    },
+    {
+      "id": 240125,
+      "name": "FabM \"Gangster\"",
+      "rarity": ""
+    },
+    {
+      "id": 240126,
+      "name": "AWM \"Spectral\"",
+      "rarity": ""
+    },
+    {
+      "id": 240127,
+      "name": "AKR12 \"Emberbird\"",
+      "rarity": ""
+    },
+    {
+      "id": 240128,
+      "name": "Kukri \"Decay\"",
+      "rarity": ""
+    },
+    {
+      "id": 240129,
+      "name": "Dagger \"Contagion\"",
+      "rarity": ""
+    },
+    {
+      "id": 240130,
+      "name": "Butterfly \"Ripple\"",
+      "rarity": ""
+    },
+    {
+      "id": 240131,
+      "name": "Karambit \"Widows Weave\"",
+      "rarity": ""
+    },
+    {
+      "id": 240132,
+      "name": "jKommando \"Plasma\"",
+      "rarity": ""
+    },
+    {
+      "id": 240133,
+      "name": "Sting \"Arcane Surge\"",
+      "rarity": ""
+    },
+    {
+      "id": 240134,
+      "name": "M110 \"Dark Pact\"",
+      "rarity": ""
+    },
+    {
+      "id": 240135,
+      "name": "USP \"Suture\"",
+      "rarity": ""
+    },
+    {
+      "id": 240136,
+      "name": "M16 \"Wraithwood\"",
+      "rarity": ""
+    },
+    {
+      "id": 240137,
+      "name": "MAC10 \"Arcane Surge\"",
+      "rarity": ""
+    },
+    {
+      "id": 240138,
+      "name": "FN \"FAL\" Astral Rift",
+      "rarity": ""
+    },
+    {
+      "id": 240139,
+      "name": "VAL \"Widows Weave\"",
+      "rarity": ""
+    },
+    {
+      "id": 240144,
+      "name": "Flash \"Solar\"",
+      "rarity": ""
+    },
+    {
+      "id": 240145,
+      "name": "P90 \"Unstoppable\"",
+      "rarity": ""
+    },
+    {
+      "id": 240146,
+      "name": "M4 \"Kachi\"",
+      "rarity": ""
+    },
+    {
+      "id": 240147,
+      "name": "TEC-9 \"Night Slayer\"",
+      "rarity": ""
+    },
+    {
+      "id": 240148,
+      "name": "F/S \"Pink Shot\"",
+      "rarity": ""
+    },
+    {
+      "id": 240149,
+      "name": "M40 \"Northern Lights\"",
+      "rarity": ""
+    },
+    {
+      "id": 240150,
+      "name": "AKR12 \"Hanami\"",
+      "rarity": ""
+    },
+    {
+      "id": 240151,
+      "name": "Tanto \"Hanami\"",
+      "rarity": ""
+    },
+    {
+      "id": 240152,
+      "name": "Scorpion \"Neko Joy\"",
+      "rarity": ""
+    },
+    {
+      "id": 240153,
+      "name": "Stiletto \"Voidroot\"",
+      "rarity": ""
+    },
+    {
+      "id": 240154,
+      "name": "M9 Bayonet \"Amber Koi\"",
+      "rarity": ""
+    },
+    {
+      "id": 240155,
+      "name": "Fang \"Wavesong\"",
+      "rarity": ""
+    },
+    {
+      "id": 240156,
+      "name": "Kunai \"Wavesong\"",
+      "rarity": ""
+    },
+    {
+      "id": 240157,
+      "name": "SPAS \"Tensai\"",
+      "rarity": ""
+    },
+    {
+      "id": 240158,
+      "name": "VAL \"Ronin\"",
+      "rarity": ""
+    },
+    {
+      "id": 240159,
+      "name": "M4A1 \"Sparkling Gaze\"",
+      "rarity": ""
+    },
+    {
+      "id": 240160,
+      "name": "Smoke \"Kiri\"",
+      "rarity": ""
+    },
+    {
+      "id": 240161,
+      "name": "HE \"Hanami\"",
+      "rarity": ""
+    },
+    {
+      "id": 240162,
+      "name": "AKR \"Vermilion\" Stattrack",
+      "rarity": ""
+    },
+    {
+      "id": 240163,
+      "name": "Desert Eagle \"Vermilion\" Stattrack",
+      "rarity": ""
+    },
+    {
+      "id": 240164,
+      "name": "Karambit \"Vermilion\"",
+      "rarity": ""
+    },
+    {
+      "id": 240166,
+      "name": "P350 \"Ink Spree\"",
+      "rarity": ""
+    },
+    {
+      "id": 240167,
+      "name": "UMP45 \"Heatwave\"",
+      "rarity": ""
+    },
+    {
+      "id": 240168,
+      "name": "FN FAL \"Charred Wood\"",
+      "rarity": ""
+    },
+    {
+      "id": 240169,
+      "name": "M60 \"Warp\"",
+      "rarity": ""
+    },
+    {
+      "id": 240170,
+      "name": "M110 \"Grid\"",
+      "rarity": ""
+    },
+    {
+      "id": 240171,
+      "name": "MP5 \"Tiles\"",
+      "rarity": ""
+    },
+    {
+      "id": 240172,
+      "name": "Akimbo Uzi \"Spray\"",
+      "rarity": ""
+    },
+    {
+      "id": 240173,
+      "name": "USP \"Rainforest\"",
+      "rarity": ""
+    },
+    {
+      "id": 240174,
+      "name": "FAMAS \"Feral\"",
+      "rarity": ""
+    },
+    {
+      "id": 240175,
+      "name": "Akimbo Uzi \"Toco\"",
+      "rarity": ""
+    },
+    {
+      "id": 240176,
+      "name": "SPAS \"Glide\"",
+      "rarity": ""
+    },
+    {
+      "id": 240177,
+      "name": "M16 \"Raiva\"",
+      "rarity": ""
+    },
+    {
+      "id": 240178,
+      "name": "M40 \"Smolder\"",
+      "rarity": ""
+    },
+    {
+      "id": 240179,
+      "name": "MAC10 \"Pixel Camouflage\"",
+      "rarity": ""
+    },
+    {
+      "id": 240180,
+      "name": "MP5 \"Iron\"",
+      "rarity": ""
+    },
+    {
+      "id": 240181,
+      "name": "F/S \"Aquamarine\"",
+      "rarity": ""
+    },
+    {
+      "id": 240182,
+      "name": "FabM \"Mayhem\"",
+      "rarity": ""
+    },
+    {
+      "id": 240183,
+      "name": "TEC-9 \"Ultimatum\"",
+      "rarity": ""
+    },
+    {
+      "id": 240184,
+      "name": "Berettas \"Verdict\"",
+      "rarity": ""
+    },
+    {
+      "id": 240185,
+      "name": "M60 \"Copper\"",
+      "rarity": ""
+    },
+    {
+      "id": 240186,
+      "name": "M16 \"Mayhem\"",
+      "rarity": ""
+    },
+    {
+      "id": 240187,
+      "name": "Akimbo Uzi \"Skull\"",
+      "rarity": ""
+    },
+    {
+      "id": 240188,
+      "name": "FN FAL \"PRO\"",
+      "rarity": ""
+    },
+    {
+      "id": 240189,
+      "name": "SM1014 \"Wasp\"",
+      "rarity": ""
+    },
+    {
+      "id": 240190,
+      "name": "AWM \"Sylvan\"",
+      "rarity": ""
+    },
+    {
+      "id": 240191,
+      "name": "P350 \"Ooze\"",
+      "rarity": ""
+    },
+    {
+      "id": 240192,
+      "name": "P90 \"Noir\"",
+      "rarity": ""
+    },
+    {
+      "id": 240193,
+      "name": "M4A1 \"Overdrive\"",
+      "rarity": ""
+    },
+    {
+      "id": 240194,
+      "name": "Desert Eagle \"Eclipse\"",
+      "rarity": ""
+    },
+    {
+      "id": 240195,
+      "name": "G22 \"Briar\"",
+      "rarity": ""
+    },
+    {
+      "id": 240196,
+      "name": "Akimbo Uzi \"Overdrive Red\"",
+      "rarity": ""
+    },
+    {
+      "id": 240197,
+      "name": "AKR \"Genesis\"",
+      "rarity": ""
+    },
+    {
+      "id": 240198,
+      "name": "Mantis \"Eclipse\"",
+      "rarity": ""
+    },
+    {
+      "id": 240199,
+      "name": "Mantis \"Citrine\"",
+      "rarity": ""
+    },
+    {
+      "id": 240200,
+      "name": "Mantis \"Nest\"",
+      "rarity": ""
+    },
+    {
+      "id": 240201,
+      "name": "Mantis \"Genesis\"",
+      "rarity": ""
+    },
+    {
+      "id": 1011002,
+      "name": "G22 \"Nest\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1011008,
+      "name": "G22 \"Frost Wyrm\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1013001,
+      "name": "P350 \"Neon\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1013003,
+      "name": "P350 \"Forest Spirit\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1013004,
+      "name": "P350 \"Rally\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1015003,
+      "name": "Desert Eagle \"Predator\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1015004,
+      "name": "Desert Eagle \"Red Dragon\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1015006,
+      "name": "Desert Eagle \"Dragon Glass\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1032001,
+      "name": "UMP45 \"Cyberpunk\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1032003,
+      "name": "UMP45 \"Shark\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1032004,
+      "name": "UMP45 \"Winged\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1032005,
+      "name": "UMP45 \"Beast\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1034001,
+      "name": "MP7 \"Offroad\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1034002,
+      "name": "MP7 \"Arcade\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1035002,
+      "name": "P90 \"Ghoul\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1041102,
+      "name": "G22 \"Starfall\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1041212,
+      "name": "USP \"Pisces\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1041502,
+      "name": "Desert Eagle \"Ace\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1041605,
+      "name": "TEC-9 \"Fable\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1041701,
+      "name": "F/S \"Venom\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1041703,
+      "name": "F/S \"Tactical\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1043202,
+      "name": "UMP45 \"Cerberus\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1043402,
+      "name": "MP7 \"Lich\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1044002,
+      "name": "AKR \"Treasure Hunter\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1044004,
+      "name": "AKR \"Sport\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1044005,
+      "name": "AKR \"Necromancer\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1044006,
+      "name": "AKR \"Carbon\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1044601,
+      "name": "M4 \"Lizard\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1044603,
+      "name": "M4 \"Samurai\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1044903,
+      "name": "FN FAL \"Tactical\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1045001,
+      "name": "AKR12 \"Railgun\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1045002,
+      "name": "AKR12 \"Pixel Camouflage\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1045301,
+      "name": "M110 \"Cyber\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1046002,
+      "name": "M4 \"Necromancer\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1046006,
+      "name": "M4 \"PRO\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1046007,
+      "name": "M4 \"Grand Prix\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1047002,
+      "name": "M16 \"Winged\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1048001,
+      "name": "FAMAS \"Beagle\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1048002,
+      "name": "FAMAS \"Fury\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1048003,
+      "name": "FAMAS \"Hull\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1051002,
+      "name": "AWM \"Phoenix\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1051003,
+      "name": "AWM \"Gear\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1051004,
+      "name": "AWM \"Scratch\" StatTrack",
+      "rarity": "-"
+    },
+    {
+      "id": 1051007,
+      "name": "AWM \"Genesis\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1052001,
+      "name": "M40 \"Quake\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1052003,
+      "name": "M40 \"Beagle\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1061101,
+      "name": "G22 \"Frozen\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1061201,
+      "name": "USP \"Stone Cold\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1061601,
+      "name": "TEC-9 \"Necromancer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1062002,
+      "name": "SM1014 \"Pathfinder\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1062003,
+      "name": "SM1014 \"Necromancer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1063401,
+      "name": "MP7 \"Winter Sport\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1065101,
+      "name": "AWM \"Winter Sport\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1065201,
+      "name": "M40 \"Arctic\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1065202,
+      "name": "M40 \"Winter Track\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1066201,
+      "name": "SM1014 \"Arctic\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071103,
+      "name": "G22 \"Monster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071104,
+      "name": "G22 \"White Carbon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071306,
+      "name": "P350 \"Radiation\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071607,
+      "name": "TEC-9 \"Reactor\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071701,
+      "name": "F/S \"Poison\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1071702,
+      "name": "F/S \"Zone\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1073208,
+      "name": "UMP45 \"Gas\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1073209,
+      "name": "UMP45 \"White Carbon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1073610,
+      "name": "MP5 \"Project Z9\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1073611,
+      "name": "MP5 \"Reactor\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1073612,
+      "name": "MP5 \"Zone\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1074800,
+      "name": "FAMAS \"Monster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1075205,
+      "name": "M40 \"Monster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1076218,
+      "name": "FabM \"Reactor\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1081107,
+      "name": "G22 \"Carbon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1081200,
+      "name": "USP \"Geometric\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1081300,
+      "name": "P350 \"Autumn\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1081700,
+      "name": "F/S \"Rush\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1081726,
+      "name": "F/S \"Wraith\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083200,
+      "name": "UMP45 \"Geometric\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083201,
+      "name": "UMP45 \"Spirit\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083400,
+      "name": "MP7 \"Revival\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083410,
+      "name": "MP7 \"Graffiti\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083411,
+      "name": "MP7 \"Banana\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1083512,
+      "name": "P90 \"Samurai\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084400,
+      "name": "AKR12 \"Geometric\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084402,
+      "name": "AKR \"Dragon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084403,
+      "name": "AKR \"Nano\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084500,
+      "name": "AKR12 \"Carbon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084600,
+      "name": "M4 \"Revival\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084624,
+      "name": "M4 \"Night Wolf\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084800,
+      "name": "FAMAS \"Autumn\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1084900,
+      "name": "FN FAL \"Phoenix Risen\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1085127,
+      "name": "AWM \"Dragon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1085300,
+      "name": "M110 \"Transition\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1086216,
+      "name": "SM1014 \"Wave\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1086300,
+      "name": "FabM \"Flight\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1086318,
+      "name": "FabM \"Parrot\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1091300,
+      "name": "P350 \"Blizzard\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1093400,
+      "name": "MP7 \"Blizzard\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1093500,
+      "name": "P90 \"Iron Will\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1093600,
+      "name": "MP5 \"Northern Fury\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1094400,
+      "name": "AKR12 \"Flow\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1094700,
+      "name": "M16 \"Iron Will\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1095100,
+      "name": "AWM \"Polar Night\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1095300,
+      "name": "M110 \"Flow\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1121200,
+      "name": "USP \"Chameleon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1121300,
+      "name": "P350 \"Oni\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1121500,
+      "name": "Desert Eagle \"Orochi\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1121600,
+      "name": "TEC-9 \"Tropic\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1123400,
+      "name": "MP7 \"Palace\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1124300,
+      "name": "M4A1 \"Bubblegum\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1124301,
+      "name": "M4A1 \"Kitsune\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1124600,
+      "name": "M4 \"Demon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1124800,
+      "name": "FAMAS \"Anger\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1125100,
+      "name": "AWM \"BOOM\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1126400,
+      "name": "M60 \"Grunge\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1126401,
+      "name": "M60 \"Steam Beast\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1131500,
+      "name": "Desert Eagle \"Yakuza\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1131700,
+      "name": "F/S \"Enforcer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1133500,
+      "name": "P90 \"R.O.N.I.N. mk9\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1133501,
+      "name": "P90 \"Z-50 F.U.J.I.N.\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1134300,
+      "name": "M4A1 \"K.I.N.G. v7.03\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1134500,
+      "name": "AKR12 \"Armored\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1134501,
+      "name": "AKR12 \"Transistor\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1134600,
+      "name": "M4 \"R.0.N.I.N. mk56\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1134700,
+      "name": "M16 \"Triumphant\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1135300,
+      "name": "M110 \"Z-07 M.A.R.K.S.M.A.N.\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1136400,
+      "name": "M60 \"Mecha\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1136401,
+      "name": "M60 \"Y-20 R.A.I.J.I.N.\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1141600,
+      "name": "TEC-9 \"Restless\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1141700,
+      "name": "F/S \"Demonic Fog\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1144300,
+      "name": "M4A1 \"Immortal\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1144400,
+      "name": "AKR \"Night Fury\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1145300,
+      "name": "M110 \"Celestial Beast\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1146300,
+      "name": "FabM \"Death Herald\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1146400,
+      "name": "M60 \"Demonic Fog\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1151600,
+      "name": "TEC-9 \"Royal Frost\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1151700,
+      "name": "F/S \"Royal Frost\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1154300,
+      "name": "M4A1 \"Year Of The Tiger\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1154800,
+      "name": "FAMAS \"Christmas Symbol\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1154900,
+      "name": "FN FAL \"Christmas Symbol\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1155200,
+      "name": "M40 \"Thief Of The Christmas\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1155300,
+      "name": "M110 \"Year Of The Tiger\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1156300,
+      "name": "FabM \"Thief Of The Christmas\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170001,
+      "name": "AKR \"Tag King\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170002,
+      "name": "AKR12 \"Steam Beast\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170003,
+      "name": "Desert Eagle \"Piranha\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170005,
+      "name": "FabM \"BOOM\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170008,
+      "name": "G22 \"Casual\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170009,
+      "name": "M4A1 \"Sour\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170010,
+      "name": "M16 \"Needle\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170011,
+      "name": "M40 \"Grip\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170017,
+      "name": "P90 \"Oops\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170018,
+      "name": "P350 \"Tag King\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170019,
+      "name": "TEC-9 \"Needle\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1170020,
+      "name": "USP \"Purple Camo\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180001,
+      "name": "AKR \"Scylla\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180002,
+      "name": "AWM \"Poseidon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180003,
+      "name": "FabM \"Hercules\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180004,
+      "name": "M4 \"Minotaur\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180005,
+      "name": "M40 \"Constellations\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180006,
+      "name": "M60 \"Ares\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180007,
+      "name": "M110 \"Themis\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180008,
+      "name": "MAC10 \"Argo\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180009,
+      "name": "MAC10 \"Constellations\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180010,
+      "name": "MP5 \"Gorgon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180011,
+      "name": "SPAS \"Griffin\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180012,
+      "name": "SPAS \"Zeus\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180013,
+      "name": "F/S \"Octopus\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180014,
+      "name": "SM1014 \"Fatal Combo\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180015,
+      "name": "TEC-9 \"Splash\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180016,
+      "name": "AKR12 \"Carving\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180017,
+      "name": "FN FAL \"Basilisk\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180018,
+      "name": "M4A1 \"Mermaid\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180019,
+      "name": "M16 \"Muraena\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180020,
+      "name": "MAC10 \"Fatal Combo\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1180021,
+      "name": "SPAS \"Octopus\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190001,
+      "name": "AKR12 \"Riot\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190002,
+      "name": "Desert Eagle \"Infection\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190003,
+      "name": "FAMAS \"Handcraft\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190004,
+      "name": "MAC10 \"Melt Away\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190005,
+      "name": "P350 \"Raider\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1190006,
+      "name": "SPAS \"Raider\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200001,
+      "name": "M4 \"Sunset\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200002,
+      "name": "UMP45 \"Luminous\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200003,
+      "name": "SPAS \"Vibe\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200004,
+      "name": "MP7 \"Space Blaster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200005,
+      "name": "MP5 \"Space Blaster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200006,
+      "name": "P90 \"Purple Mist\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200007,
+      "name": "M16 \"Retro Arcade\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200008,
+      "name": "MAC10 \"Purple Mist\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200009,
+      "name": "AKR \"Digital Burst\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1200010,
+      "name": "USP \"Digital Burst\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220001,
+      "name": "MAC10 \"Noxious\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220009,
+      "name": "USP \"Ignite\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220011,
+      "name": "AKR \"Evolution\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220012,
+      "name": "AWM \"Kings\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220013,
+      "name": "TEC-9 \"Tie Dye\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220014,
+      "name": "MAC10 \"Shogun Stripes\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220015,
+      "name": "Berettas \"Soul Devourer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220016,
+      "name": "Berettas \"Damascus\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220017,
+      "name": "P90 \"Clash\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220018,
+      "name": "SPAS \"Taint\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220019,
+      "name": "M16 \"Shogun Stripes\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1220020,
+      "name": "Desert Eagle \"Venator\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230001,
+      "name": "AKR12 \"Ashbringer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230002,
+      "name": "F/S \"Ophidian\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230003,
+      "name": "G22 \"Lion lord\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230004,
+      "name": "M4A1 \"Paladin\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230005,
+      "name": "M40 \"Wyvern\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230006,
+      "name": "MAC10 \"Wild Rage\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230007,
+      "name": "P90 \"Dragon Flame\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230008,
+      "name": "SPAS \"Unicorn\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230009,
+      "name": "UMP45 \"Warchief\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230010,
+      "name": "USP \"Griffin\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230011,
+      "name": "Berettas \"Blazing Maw\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1230012,
+      "name": "Berettas \"Royal Rose\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240001,
+      "name": "TEC-9 \"Glitch\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240002,
+      "name": "FabM \"Cranium\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240003,
+      "name": "M60 \"Spaceware\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240004,
+      "name": "Berettas \"Hexagon\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240005,
+      "name": "FAMAS \"Stellar Blitz\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240006,
+      "name": "AWM \"Xenoguard\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240016,
+      "name": "MP7 \"Ridge\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240017,
+      "name": "FN FAL \"Scaleskitter\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240018,
+      "name": "UMP45 \"Arid\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240019,
+      "name": "MAC10 \"Arid\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240020,
+      "name": "P350 \"Sandspirit\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240021,
+      "name": "SM1014 \"Serpent\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240022,
+      "name": "M4A1 \"Serpent\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240023,
+      "name": "M110 \"Harbinger\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240024,
+      "name": "Desert Eagle \"Dust Devil\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240025,
+      "name": "USP \"Mirage Menace\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240026,
+      "name": "M16 \"Dust Devil\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240027,
+      "name": "AKR \"Mirage Menace\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240035,
+      "name": "MP5 \"Insanity\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240036,
+      "name": "M60 \"Quantum\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240037,
+      "name": "Berettas \"Hybrid\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240038,
+      "name": "FabM \"Tindalos\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240039,
+      "name": "G22 \"Haunt\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240040,
+      "name": "M40 \"Venom Shade\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240041,
+      "name": "F/S \"Hellspawn\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240042,
+      "name": "P90 \"Revenant\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240043,
+      "name": "AKR12 \"Haunt\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240044,
+      "name": "M4 \"N-Kai\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240046,
+      "name": "TEC-9 \"Verglas\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240047,
+      "name": "FN FAL \"Verglas\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240048,
+      "name": "FAMAS \"Snow Storm\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240049,
+      "name": "Berettas \"Lumos Shard\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240050,
+      "name": "M16 \"Bigfoot\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240051,
+      "name": "AKR \"Icewing\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240052,
+      "name": "MP7 \"Festal Wrap\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240053,
+      "name": "AWM \"Festal Wrap\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240054,
+      "name": "P350 \"Festal Wrap\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240055,
+      "name": "SM1014 \"Freezing Gasp\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240071,
+      "name": "MAC10 \"Corrode\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240072,
+      "name": "USP \"Corrode\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240073,
+      "name": "M110 \"Reach Keeper\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240074,
+      "name": "VAL \"Forge\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240075,
+      "name": "F/S \"Toxic\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240076,
+      "name": "UMP45 \"Industrial\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240077,
+      "name": "M60 \"Fatal\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240078,
+      "name": "SPAS \"Dangerous\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240079,
+      "name": "P90 \"Fusion Core\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240080,
+      "name": "VAL \"Oil Sheen\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240081,
+      "name": "Desert Eagle \"Fusion Core\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240082,
+      "name": "M4A1 \"Ferocity\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240091,
+      "name": "M4 \"Flock\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240092,
+      "name": "Desert Eagle \"Violet Flame\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240093,
+      "name": "M4A1 \"Stainless\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240094,
+      "name": "VAL \"Joker\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240095,
+      "name": "USP \"Ghosts\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240096,
+      "name": "M40 \"Disguise\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240097,
+      "name": "G22 \"Flock\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240098,
+      "name": "TEC-9 \"Disguise\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240099,
+      "name": "MP7 \"Fright\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240100,
+      "name": "AKR12 \"Mimicry\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240101,
+      "name": "VAL \"Gilded Gale\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240102,
+      "name": "AWM \"Hohei Taisho\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240103,
+      "name": "M40 \"Daybreak\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240104,
+      "name": "SM1014 \"Triton\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240105,
+      "name": "MP5 \"Water Gun\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240106,
+      "name": "FN FAL \"Dusk Tide\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240107,
+      "name": "VAL \"Solstice\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240108,
+      "name": "M16 \"Sea Glint\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240116,
+      "name": "F/S \"Polymer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240117,
+      "name": "Berettas \"Construction Sector\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240118,
+      "name": "FAMAS \"Oxide\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240119,
+      "name": "MP7 \"Rebellion\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240120,
+      "name": "P350 \"Gearshift\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240121,
+      "name": "M40 \"Skyfall\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240122,
+      "name": "VAL \"Night City\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240123,
+      "name": "TEC-9 \"Gangster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240124,
+      "name": "M4 \"Ironclad\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240125,
+      "name": "FabM \"Gangster\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240126,
+      "name": "AWM \"Spectral\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240127,
+      "name": "AKR12 \"Emberbird\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240134,
+      "name": "M110 \"Dark Pact\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240135,
+      "name": "USP \"Suture\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240136,
+      "name": "M16 \"Wraithwood\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240137,
+      "name": "MAC10 \"Arcane Surge\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240138,
+      "name": "FN FAL \"Astral Rift\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240139,
+      "name": "VAL \"Widows Weave\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240145,
+      "name": "P90 \"Unstoppable\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240146,
+      "name": "M4 \"Kachi\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240147,
+      "name": "TEC-9 \"Night Slayer\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240148,
+      "name": "F/S \"Pink Shot\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240149,
+      "name": "M40 \"Northern Lights\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240150,
+      "name": "AKR12 \"Hanami\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240157,
+      "name": "SPAS \"Tensai\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240158,
+      "name": "VAL \"Ronin\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240159,
+      "name": "M4A1 \"Sparkling Gaze\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240162,
+      "name": "AKR \"Vermilion\" Stattrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240163,
+      "name": "Desert Eagle \"Vermilion\" Stattrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240166,
+      "name": "P350 \"Ink Spree\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240167,
+      "name": "UMP45 \"Heatwave\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240168,
+      "name": "FN FAL \"Charred Wood\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240169,
+      "name": "M60 \"Warp\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240170,
+      "name": "M110 \"Grid\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240171,
+      "name": "MP5 \"Tiles\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240172,
+      "name": "Akimbo Uzi \"Spray\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240173,
+      "name": "USP \"Rainforest\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240174,
+      "name": "FAMAS \"Feral\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240175,
+      "name": "Akimbo Uzi \"Toco\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240176,
+      "name": "SPAS \"Glide\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240177,
+      "name": "M16 \"Raiva\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240186,
+      "name": "M16 \"Mayhem\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240187,
+      "name": "Akimbo Uzi \"Skull\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240188,
+      "name": "FN FAL \"PRO\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240189,
+      "name": "SM1014 \"Wasp\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240190,
+      "name": "AWM \"Sylvan\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240191,
+      "name": "P350 \"Ooze\" StatTrack",
+      "rarity": "Epic"
+    },
+    {
+      "id": 1240192,
+      "name": "P90 \"Noir\" StatTrack",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 1240193,
+      "name": "M4A1 \"Overdrive\" StatTrack",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 1240194,
+      "name": "Desert Eagle \"Eclipse\" StatTrack",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 1240195,
+      "name": "G22 \"Briar\" StatTrack",
+      "rarity": "Epic"
+    },
+    {
+      "id": 1240196,
+      "name": "Akimbo Uzi \"Overdrive Red\" StatTrack",
+      "rarity": ""
+    },
+    {
+      "id": 1240197,
+      "name": "AKR \"Genesis\" StatTrack",
+      "rarity": ""
+    }
+  ]
+}

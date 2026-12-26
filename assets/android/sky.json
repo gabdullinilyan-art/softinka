@@ -1,0 +1,32 @@
+{
+  "source_sha256": "477aee6ce9c5954802e8a2d49ffad14b65034b5972c79c4235c15e3799fd6718",
+  "sha256": "8d1aeab3f89045414e33c3de18f4436232de06e419720bd5e0bb5dbf5d43c674",
+  "bytes": 11634606,
+  "unity": "6000.3.13f1",
+  "platform": "Android",
+  "material_paths": [
+    "assets/visualskies/pinksky_1.mat",
+    "assets/visualskies/pinksky_2.mat",
+    "assets/visualskies/pinksky_3.mat",
+    "assets/visualskies/pinksky_4.mat",
+    "assets/visualskies/pinksky_5.mat"
+  ],
+  "shader": "Hidden/CustomChams/PinkSky",
+  "shader_platforms": [
+    9,
+    18
+  ],
+  "shader_tags": {
+    "PreviewType": "Skybox",
+    "QUEUE": "Background",
+    "RenderType": "Background"
+  },
+  "embedded_texture_count": 5,
+  "objects": {
+    "Texture2D": 5,
+    "Material": 5,
+    "Shader": 1,
+    "AssetBundle": 1
+  },
+  "verification": "Serialized graph and shader verified; camera/scene use requires in-game validation."
+}

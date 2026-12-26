@@ -1,0 +1,76 @@
+name: Build Windows DLL
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Find project
+        run: |
+          $candidates = @($env:GITHUB_WORKSPACE, (Join-Path $env:GITHUB_WORKSPACE 'so2-clean'))
+          $project = $candidates | Where-Object {
+            (Test-Path -LiteralPath (Join-Path $_ 'CMakeLists.txt')) -and
+            (Test-Path -LiteralPath (Join-Path $_ 'features/features.cpp'))
+          } | Select-Object -First 1
+          if (-not $project) {
+            throw 'Extract the complete so2-clean sources into the repository root or its so2-clean directory.'
+          }
+          foreach ($bundle in @('rain', 'model', 'fog', 'sky')) {
+            $path = Join-Path $project "assets/android/$bundle.bundle"
+            if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
+              throw "Required asset is missing: $path"
+            }
+          }
+          "SO2_SOURCE_DIR=$project" >> $env:GITHUB_ENV
+
+      - name: Configure MSVC x64
+        run: |
+          cmake -S "$env:SO2_SOURCE_DIR" -B "$env:GITHUB_WORKSPACE/build-actions" -G "Visual Studio 17 2022" -A x64
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Build Release DLL
+        run: |
+          cmake --build "$env:GITHUB_WORKSPACE/build-actions" --config Release --target so2_cheat --parallel 2
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Verify output
+        run: |
+          $release = Join-Path $env:GITHUB_WORKSPACE 'build-actions/Release'
+          $dlls = @(Get-ChildItem -LiteralPath $release -Filter 'so2_cheat*.dll' -File -ErrorAction Stop)
+          if ($dlls.Count -ne 1 -or $dlls[0].Length -eq 0) {
+            throw 'Expected one nonempty so2_cheat DLL.'
+          }
+          foreach ($bundle in @('rain', 'model', 'fog', 'sky')) {
+            $file = Get-Item -LiteralPath (Join-Path $release "$bundle.bundle") -ErrorAction Stop
+            if ($file.Length -eq 0) { throw "Empty bundle: $bundle" }
+          }
+
+      - name: Upload DLL and assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: so2-windows-x64-release
+          path: |
+            build-actions/Release/so2_cheat*.dll
+            build-actions/Release/rain.bundle
+            build-actions/Release/model.bundle
+            build-actions/Release/fog.bundle
+            build-actions/Release/sky.bundle
+          if-no-files-found: error
+          retention-days: 7
